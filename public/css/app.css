@@ -1,0 +1,103 @@
+/* Teman Belajar AI — huruf besar dan kontras tinggi untuk pembaca 50+ */
+:root{
+  --teal:#0F5F5C; --teal-dark:#0A4441; --orange:#E8833A; --orange-text:#B35418;
+  --cream:#FBF7F0; --sand:#F3E6D3; --ink:#1E2A29; --muted:#4A5856; --line:#E4DCCD;
+  --ok:#1F7A3A; --err:#B42318; --radius:16px;
+}
+*{box-sizing:border-box}
+html{font-size:19px;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+img{max-width:100%;height:auto}
+a{color:var(--teal)} a:hover{color:var(--teal-dark)}
+h1,h2,h3{line-height:1.2;color:var(--teal);margin:0 0 .6em}
+h1{font-size:clamp(2rem,5vw,3rem);font-weight:900}
+h2{font-size:clamp(1.5rem,3.5vw,2rem);font-weight:900}
+h3{font-size:1.15rem;font-weight:800;color:var(--ink)}
+p{margin:0 0 1em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:720px}
+
+/* Header & footer */
+.site-header{background:#fff;border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--teal);font-weight:900;font-size:1.15rem}
+.brand img{width:48px;height:48px;border-radius:50%}
+.site-footer{background:var(--teal-dark);color:#E9F1F0;padding:40px 0;margin-top:64px;font-size:.9rem}
+.site-footer a{color:#fff}
+.site-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 20px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:12px 28px;border-radius:999px;border:0;
+  background:var(--orange);color:#fff;font:inherit;font-weight:800;font-size:1.05rem;text-decoration:none;cursor:pointer}
+.btn:hover{background:#D2722B;color:#fff}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1B6FD8;outline-offset:2px}
+.btn-teal{background:var(--teal)} .btn-teal:hover{background:var(--teal-dark)}
+.btn-ghost{background:transparent;color:var(--teal);border:2px solid var(--teal)} .btn-ghost:hover{background:#E3EEEC;color:var(--teal-dark)}
+.btn-small{min-height:44px;padding:8px 18px;font-size:.9rem}
+
+/* Sections */
+section{padding:56px 0}
+.hero{padding:56px 0 64px;background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:40px}
+.hero-text{flex:999 1 480px;min-width:0}
+.hero-art{flex:1 1 260px;display:flex;justify-content:center}
+.hero-art img{width:min(320px,80vw);border-radius:32px}
+.lead{font-size:1.2rem;color:var(--muted)}
+.price{font-size:1.6rem;font-weight:900;color:var(--orange-text)}
+.badge{display:inline-block;background:var(--sand);color:var(--orange-text);font-weight:800;border-radius:999px;padding:4px 14px;font-size:.85rem;margin-bottom:16px}
+.alt{background:#fff}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.alt .card{background:var(--cream)}
+.chapters{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:ch}
+.chapters li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px 16px 72px;position:relative;counter-increment:ch}
+.chapters li::before{content:counter(ch);position:absolute;left:18px;top:16px;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.chapters strong{display:block;color:var(--ink)}
+.chapters span{color:var(--muted);font-size:.95rem}
+.checks{list-style:none;padding:0;margin:0}
+.checks li{padding-left:36px;position:relative;margin-bottom:12px}
+.checks li::before{content:"";position:absolute;left:4px;top:.45em;width:18px;height:10px;border-left:4px solid var(--teal);border-bottom:4px solid var(--teal);transform:rotate(-45deg)}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin-bottom:12px}
+summary{font-weight:800;cursor:pointer;min-height:32px}
+details p{margin:12px 0 0;color:var(--muted)}
+
+/* Forms */
+.form-card{background:#fff;border:2px solid var(--teal);border-radius:24px;padding:28px}
+.field{margin-bottom:18px}
+label{display:block;font-weight:800;margin-bottom:6px}
+.hint{font-weight:400;color:var(--muted);font-size:.9rem}
+input[type=text],input[type=email],input[type=tel],input[type=password],input[type=file],select{
+  width:100%;min-height:52px;padding:10px 14px;border:2px solid #B9B0A0;border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:24px;height:24px;margin-top:4px;flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.alert{border-radius:12px;padding:14px 18px;margin-bottom:18px;font-weight:700}
+.alert-ok{background:#E6F4EA;color:var(--ok)}
+.alert-err{background:#FDECEA;color:var(--err)}
+.error{color:var(--err);font-size:.9rem;margin-top:4px;font-weight:700}
+
+/* Status page */
+.status{display:inline-block;border-radius:999px;padding:4px 14px;font-weight:800;font-size:.9rem}
+.status-paid{background:#E6F4EA;color:var(--ok)}
+.status-pending{background:#FFF4E5;color:#8A4B00}
+.status-failed,.status-expired{background:#FDECEA;color:var(--err)}
+
+/* Admin */
+.admin-nav{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.admin-nav a{font-weight:800;text-decoration:none}
+.stats{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin-bottom:28px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.stat b{display:block;font-size:1.8rem;color:var(--teal)}
+.table-box{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--cream)}
+.pager{display:flex;gap:12px;margin-top:16px}
+
+/* Kesiapan berjualan: centang hijau = sudah, silang merah = belum */
+.readiness{list-style:none;padding:0;margin:0}
+.readiness li{padding-left:36px;position:relative;margin-bottom:12px}
+.readiness li::before{position:absolute;left:4px;top:0;font-weight:900;font-size:1.2rem}
+.ready-yes::before{content:"\2713";color:var(--ok)}
+.ready-no::before{content:"\2717";color:var(--err)}
